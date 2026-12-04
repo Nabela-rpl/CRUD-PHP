@@ -90,17 +90,17 @@ if (isset($_POST['ubah'])) {
 
   <!-- Main Sidebar Container -->
   <aside class="main-sidebar sidebar-dark-primary elevation-4">
-    <a href="index2.php" class="brand-link">
-      <span class="brand-text font-weight-light ml-2">AdminLTE 3</span>
-    </a>
+    <div class="brand-link text-center py-3">
+      <a href="index2.php" class="text-white h4 font-weight-bold mb-0 d-block" style="letter-spacing: 1px;">CRUD PHP</a>
+    </div>
 
     <div class="sidebar">
       <div class="user-panel mt-3 pb-3 mb-3 d-flex align-items-center">
         <div class="image">
-          <i class="fas fa-user-circle fa-2x text-white ml-1"></i>
+          <img src="assets/img/foto.jpeg" class="img-circle elevation-2" alt="Foto Profil Admin" style="width: 38px; height: 38px; object-fit: cover;">
         </div>
         <div class="info">
-          <a href="#" class="d-block">Admin</a>
+          <a href="#" class="d-block">Nabela Putri Sanjaya</a>
         </div>
       </div>
 
